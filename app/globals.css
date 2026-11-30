@@ -401,3 +401,9 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 .tmain b{font-size:14px;overflow-wrap:anywhere}
 .tamt{font-size:14px;white-space:nowrap}
 .hero.mini .hstats div:last-child b{font-size:15px;white-space:nowrap}
+.shalert{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:14px;border:1px solid var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--surface));margin-bottom:12px}
+.shalert div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.shalert b{color:var(--bad)}
+.shalert span{font-size:13px;color:var(--muted)}
+.shalert .btn{flex:none}
+.menu>.shalert{position:sticky;top:0;z-index:5;box-shadow:0 6px 16px -8px rgba(0,0,0,.3)}
