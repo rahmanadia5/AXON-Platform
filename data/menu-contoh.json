@@ -436,7 +436,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "cinnamon-latte",
@@ -452,7 +453,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "iced-americano-1-shot",
@@ -468,7 +470,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "iced-americano-triple-shot",
@@ -484,7 +487,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "americano-green-apple",
@@ -500,7 +504,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "kopi-susu-pistachio",
@@ -516,7 +521,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "kopi-susu-butterscotch-full-susu",
@@ -532,7 +538,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "iced-tea",
@@ -724,7 +731,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "milktea-peach",
@@ -740,7 +748,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "peach-tea",
@@ -756,7 +765,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "choco-mint",
@@ -772,7 +782,8 @@
    "resep": [],
    "jenis": "minuman",
    "tanpaStok": true,
-   "resepBelumAda": true
+   "resepBelumAda": true,
+   "sembunyi": true
   },
   {
    "id": "chicken-katsu-ricebowl",
