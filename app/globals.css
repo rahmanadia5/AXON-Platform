@@ -355,3 +355,9 @@ details.day[open] summary{margin-bottom:8px}
 .rsdest{margin-top:6px}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn:not(.ghost):not(.peach):not(.danger),:root:not([data-theme=light]) .rsbtn,:root:not([data-theme=light]) .chip.rschip,:root:not([data-theme=light]) .hero{background:linear-gradient(135deg,#b3a9f5 0%,#8f84e0 55%,#6d61c4 100%);color:#11101f}}
 :root[data-theme=dark] .btn:not(.ghost):not(.peach):not(.danger),:root[data-theme=dark] .rsbtn,:root[data-theme=dark] .chip.rschip,:root[data-theme=dark] .hero{background:linear-gradient(135deg,#b3a9f5 0%,#8f84e0 55%,#6d61c4 100%);color:#11101f}
+.errmsg{color:var(--bad);font-size:12px;font-weight:700}
+.field.need input,.field.need select{border-color:var(--bad);box-shadow:0 0 0 2px color-mix(in srgb,var(--bad) 25%,transparent)}
+.field.need>label{color:var(--bad)}
+.ico{display:inline-flex;vertical-align:-3px;margin-right:6px}
+.btn .ico,.chip .ico{margin-right:6px}
+.rsform .field.need{outline:none}
