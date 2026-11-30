@@ -390,3 +390,14 @@ details.day[open] summary{margin-bottom:8px}
 .rbody{display:flex;flex-direction:column;min-width:0}
 .rbody b{overflow-wrap:anywhere}
 a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.shiftband{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:12px;background:var(--lav);color:var(--fg)}
+.shiftband span{font-size:13px}
+.hero.mini .hv{font-size:26px}
+.trxlist{display:flex;flex-direction:column}
+.trx{display:grid;grid-template-columns:48px 1fr auto;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.trx:first-child{border-top:0}
+.tjam{font-weight:800;color:var(--brand);font-size:14px;padding-top:1px}
+.tmain{display:flex;flex-direction:column;min-width:0}
+.tmain b{font-size:14px;overflow-wrap:anywhere}
+.tamt{font-size:14px;white-space:nowrap}
+.hero.mini .hstats div:last-child b{font-size:15px;white-space:nowrap}
