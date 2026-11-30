@@ -234,3 +234,16 @@ button{cursor:pointer}
 .rsq{min-width:22px;text-align:center;font-weight:800}
 .rsbar{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;background:var(--bg)}
 .rsbar .btn{width:auto;padding-inline:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:6px}
+.kpi{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:12px}
+.kpi small{display:block;color:var(--muted);font-size:12px}.kpi b{font-size:20px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.dcard{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.dcard.live{border-color:var(--brand)}
+.dcard .r{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dnums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.dnums small{display:block;color:var(--muted);font-size:11px}
+.dtarget{display:grid;grid-template-columns:auto 1fr;gap:4px 8px;align-items:center}
+.dtarget .tbar{height:6px;border-radius:9px;background:var(--line);overflow:hidden}.dtarget .tbar i{display:block;height:100%;background:var(--brand)}
+.alertbtn{text-align:left;background:var(--surface);font-weight:600}
+.item.needbuy{border-color:var(--peach)}
+.chip.need{border-color:var(--bad);color:var(--bad)}

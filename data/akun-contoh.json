@@ -9,6 +9,24 @@
    "aktif": true
   },
   {
+   "id": "u_aul",
+   "nama": "Mas Aul",
+   "username": "aul",
+   "pinHash": "d519cd432b5d4d6b884cb5e9364f63c5a5ace0cdecb56dd5d6380f63cba725f7",
+   "role": "owner",
+   "aktif": true,
+   "pinSementara": true
+  },
+  {
+   "id": "u_dina",
+   "nama": "Dina",
+   "username": "dina",
+   "pinHash": "46bcebfdbf97ca02ed664982036b4a5f047552180c04573b348e412009a97c2b",
+   "role": "gudang",
+   "aktif": true,
+   "pinSementara": true
+  },
+  {
    "id": "u_atar",
    "nama": "Atar",
    "username": "atar",
@@ -40,7 +58,25 @@
    "nama": "Riefky",
    "username": "riefky",
    "pinHash": "7aa080d21eae97550f3bc65d6c3d181472c5f1a51a5d532f8fa29eefe287c479",
-   "role": "kasir",
+   "role": "barista",
+   "aktif": true,
+   "pinSementara": true
+  },
+  {
+   "id": "u_rifa",
+   "nama": "Rifa",
+   "username": "rifa",
+   "pinHash": "440ae23dddb03f2eefcc314c02c9960dc7947067686f9707b23ec3959127f2e8",
+   "role": "barista",
+   "aktif": true,
+   "pinSementara": true
+  },
+  {
+   "id": "u_oji",
+   "nama": "Oji",
+   "username": "oji",
+   "pinHash": "c7b4f693676f3fbc02ca404950ff17cf91ca865fbfa0a852bc2e5d8ed4b9a7e1",
+   "role": "barista",
    "aktif": true,
    "pinSementara": true
   }
