@@ -361,3 +361,10 @@ details.day[open] summary{margin-bottom:8px}
 .ico{display:inline-flex;vertical-align:-3px;margin-right:6px}
 .btn .ico,.chip .ico{margin-right:6px}
 .rsform .field.need{outline:none}
+.addrow{display:flex;gap:8px;align-items:center}
+.addrow input{flex:1;min-width:0}
+.addrow .qin{flex:0 0 90px}
+.alert.ok{border-color:var(--ok)}
+.alert.ok b{color:var(--ok)}
+.alert:not(.warn):not(.bad):not(.ok){border-color:var(--line)}
+.alert:not(.warn):not(.bad):not(.ok) b{color:var(--fg)}
