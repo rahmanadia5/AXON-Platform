@@ -221,3 +221,16 @@ button{cursor:pointer}
 .chk{white-space:nowrap}
 .app{grid-template-columns:minmax(0,1fr)}.stok,.menu{min-width:0}
 .avatar{width:36px;height:36px;border-radius:50%;border:0;background:var(--brand);color:var(--brand-fg);font-weight:800;font-size:13px;flex:none}
+.persona{display:flex;flex-direction:column;gap:6px;margin:6px 0}
+.rjbody{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.rjbody input{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.rjcard .step,.rscard .step{align-self:flex-start}
+.rsform{display:flex;flex-direction:column;gap:10px;margin-bottom:18px}
+.rsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.rscard{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:8px 10px}
+.rscard.on{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
+.rsmain{display:flex;align-items:center;gap:10px;background:none;border:0;text-align:left;padding:0;min-width:0;flex:1}
+.rsmain b{display:block;font-size:14px}
+.rsq{min-width:22px;text-align:center;font-weight:800}
+.rsbar{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;background:var(--bg)}
+.rsbar .btn{width:auto;padding-inline:18px}
