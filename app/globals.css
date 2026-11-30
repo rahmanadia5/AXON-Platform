@@ -344,3 +344,14 @@ details.dcard summary{list-style:none;cursor:pointer}
 .sumwrap{display:flex;flex-direction:column;gap:12px}
 details.day summary{display:flex;flex-direction:column;gap:6px}
 details.day[open] summary{margin-bottom:8px}
+/* depth */
+.btn:not(.ghost):not(.peach):not(.danger){background:linear-gradient(135deg,#5b4fa8 0%,var(--brand) 55%,#2c2650 100%);color:#fff;box-shadow:0 6px 16px -6px rgba(63,55,111,.6),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn.peach{background:linear-gradient(135deg,#ffdcc2,var(--peach));box-shadow:0 6px 16px -8px rgba(250,160,100,.6)}
+.btn:not(:disabled):active{transform:translateY(1px)}
+.btn{transition:transform .08s,box-shadow .15s}
+.rsbtn,.chip.rschip{background:linear-gradient(135deg,#5b4fa8,#3f376f);color:#fff;border-color:transparent}
+.hero{background:linear-gradient(135deg,#5b4fa8 0%,#3f376f 60%,#2a2450 100%);color:#fff;box-shadow:0 10px 24px -12px rgba(63,55,111,.7)}
+.dcard,.kpi,.pcard,.tile{box-shadow:0 1px 2px rgba(17,16,31,.06),0 4px 14px -8px rgba(17,16,31,.18)}
+.rsdest{margin-top:6px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn:not(.ghost):not(.peach):not(.danger),:root:not([data-theme=light]) .rsbtn,:root:not([data-theme=light]) .chip.rschip,:root:not([data-theme=light]) .hero{background:linear-gradient(135deg,#b3a9f5 0%,#8f84e0 55%,#6d61c4 100%);color:#11101f}}
+:root[data-theme=dark] .btn:not(.ghost):not(.peach):not(.danger),:root[data-theme=dark] .rsbtn,:root[data-theme=dark] .chip.rschip,:root[data-theme=dark] .hero{background:linear-gradient(135deg,#b3a9f5 0%,#8f84e0 55%,#6d61c4 100%);color:#11101f}
