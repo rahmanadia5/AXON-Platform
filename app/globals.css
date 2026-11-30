@@ -256,3 +256,5 @@ button{cursor:pointer}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .confirm .btn.danger{background:var(--bad);color:#fff;border-color:var(--bad)}
 .btn.ghost.tutupbtn{color:var(--bad);border-color:var(--bad)}
+.persona.need,.field.need{outline:2px solid var(--bad);outline-offset:4px;border-radius:10px}
+.jamc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:140px}
