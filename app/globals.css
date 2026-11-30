@@ -248,3 +248,11 @@ button{cursor:pointer}
 .item.needbuy{border-color:var(--peach)}
 .chip.need{border-color:var(--bad);color:var(--bad)}
 .ugroup{display:flex;flex-direction:column;gap:6px;margin-top:4px}.ugh{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tutupbtn{color:var(--bad);border-color:var(--bad)}
+.cart .tutupbtn.desk{margin-top:4px}
+@media (max-width:860px){.cartbar{flex-direction:column;gap:6px}.cartbar .tutupbtn{flex:none;justify-content:center;padding-block:8px;font-size:14px}.cart .tutupbtn.desk{display:none}.menu{padding-bottom:170px}}
+.confirm{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,380px);background:var(--surface);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 60px rgba(17,16,31,.35)}
+.confirm h2{margin:0;font-size:19px}.confirm p{margin:0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.confirm .btn.danger{background:var(--bad);color:#fff;border-color:var(--bad)}
+.btn.ghost.tutupbtn{color:var(--bad);border-color:var(--bad)}
