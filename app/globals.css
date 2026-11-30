@@ -200,3 +200,17 @@ button{cursor:pointer}
 .target .tl{font-weight:700;color:var(--fg)}
 .target .tbar{min-width:60px}
 .pay{grid-template-columns:repeat(3,1fr)}
+.iconbtn.back{font-size:20px;line-height:1;padding:5px 12px}
+.rfilter{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.rrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rrow .field{min-width:0}
+.feed{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.fday{margin:0;padding:10px 12px;font-size:13px;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--line);text-transform:capitalize}
+.fitem{display:grid;grid-template-columns:44px 1fr auto;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);align-items:start}
+.fitem:last-child{border-bottom:0}
+.ftime{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:1px}
+.fbody{min-width:0}
+.ftitle{font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.ftag{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;margin-right:6px;background:var(--lav,#DCD8FE);color:#3F376F;vertical-align:1px}
+.ftag.stok{background:#FACFB0;color:#11101F}.ftag.shift{background:#3F376F;color:#fff}.ftag.ubah{background:#11101F;color:#fff}
+.fval{font-weight:700;font-size:14px;white-space:nowrap;text-align:right}
