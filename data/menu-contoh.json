@@ -950,7 +950,8 @@
    ],
    "resep": [],
    "jenis": "makanan",
-   "tanpaStok": true
+   "tanpaStok": false,
+   "stokJadi": true
   },
   {
    "id": "nasi",
