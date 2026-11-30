@@ -268,3 +268,10 @@ details.dcard[open] summary{margin-bottom:6px}
 .wbar i{display:block;width:100%;background:var(--brand);border-radius:8px}
 .wv{font-size:11px;font-weight:700;min-height:14px}.wd{font-size:11px;color:var(--muted);text-transform:capitalize}
 .btn.big{padding-block:16px;font-size:17px}
+.rssec{margin-top:18px;display:flex;flex-direction:column;gap:8px}
+.rssec .r{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.btn.small{width:auto;padding:8px 12px;font-size:14px}
+.rsitem{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface)}
+.rsitem.done{opacity:.7}
+.rscheck{display:flex;gap:10px;align-items:flex-start;cursor:pointer;min-width:0}
+.rscheck input{width:22px;height:22px;flex:none;accent-color:var(--brand);margin-top:1px}
