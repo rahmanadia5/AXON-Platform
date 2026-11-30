@@ -287,3 +287,5 @@ details.dcard[open] summary{margin-bottom:6px}
 .rscheck{display:flex;gap:10px;align-items:flex-start;cursor:pointer;min-width:0}
 .rscheck input{width:22px;height:22px;flex:none;accent-color:var(--brand);margin-top:1px}
 .rsitem .tag{white-space:nowrap;flex:none}
+.rsitem.flash{animation:rsflash 1.6s ease-out}
+@keyframes rsflash{0%,40%{box-shadow:0 0 0 3px var(--brand)}100%{box-shadow:0 0 0 0 transparent}}
