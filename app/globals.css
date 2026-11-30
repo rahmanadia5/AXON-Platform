@@ -158,3 +158,40 @@ button{cursor:pointer}
 }
 @media (prefers-reduced-motion:reduce){.cart{transition:none}.tile:active{transform:none}}
 .tbl td:first-child{min-width:150px}
+
+/* revisi: produk bergambar */
+.back{font-weight:800}
+.tile .sisa{position:absolute;bottom:10px;right:12px;font-size:12px;color:var(--muted);font-weight:600}
+.sechead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:8px}
+.sechead .sec{margin:0;font-size:18px}
+.thumb{width:56px;height:56px;border-radius:12px;object-fit:cover;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+.thumb.sm{width:40px;height:40px;border-radius:10px;font-size:14px}
+.thumb.lg{width:100%;height:auto;aspect-ratio:4/3;border-radius:12px;font-size:34px}
+.thumb.xl{width:160px;height:160px;border-radius:16px;font-size:44px}
+.thumb.ph.t1{background:var(--brand);color:var(--brand-fg)}
+.thumb.ph.t2{background:var(--lav);color:var(--fg)}
+.thumb.ph.t3{background:var(--peach);color:var(--peach-fg)}
+.prow{display:flex;align-items:center;gap:10px;min-width:0}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.pcard{display:flex;gap:12px;align-items:center;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
+.pbody{display:flex;flex-direction:column;gap:6px;min-width:0}
+.pstock{display:flex;flex-wrap:wrap;gap:4px}
+.pill{display:inline-flex;align-items:baseline;gap:4px;padding:2px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13px}
+.pill small{color:var(--muted);font-size:11px}
+.pill.low{border-color:var(--warn)} .pill.low b{color:var(--warn)}
+.pill.neg{border-color:var(--bad)} .pill.neg b{color:var(--bad)}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.hcard{display:flex;flex-direction:column;gap:10px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px}
+.hbody{display:flex;flex-direction:column;gap:6px;padding:0 4px 4px}
+.hname{font-size:17px}
+.hnums{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.hnums small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.mchip{font-size:12px;font-weight:800;padding:3px 8px;border-radius:999px;background:var(--lav);margin-left:auto}
+.mchip.low{background:var(--peach);color:var(--peach-fg)}
+.pdetail{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.pside{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.bignum small{display:block;font-size:12px;color:var(--muted)}
+.bignum b{font-size:26px}
+.tbl tr.total td{border-top:1px solid var(--line)}
+@media (max-width:860px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pgrid{grid-template-columns:1fr}.thumb.xl{width:120px;height:120px}}
+.sheet .tbl{min-width:0}
