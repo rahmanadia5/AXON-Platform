@@ -275,7 +275,15 @@ details.dcard[open] summary{margin-bottom:6px}
 .rssec{margin-top:18px;display:flex;flex-direction:column;gap:8px}
 .rssec .r{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .btn.small{width:auto;padding:8px 12px;font-size:14px}
-.rsitem{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface)}
-.rsitem.done{opacity:.7}
+.rsitem{display:flex;flex-direction:column;align-items:stretch;gap:8px;background:var(--surface);text-align:left}
+.rslines{display:flex;flex-direction:column;gap:4px}
+.rslines .rscheck{align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.rslines .rscheck.ok{background:var(--tile-off)}
+.rslines .rscheck.ok b{text-decoration:line-through;opacity:.7}
+.rsname{flex:1;min-width:0}
+.rsbtn{background:var(--brand);color:var(--brand-fg);border:none;box-shadow:0 4px 14px rgba(63,55,111,.35);font-weight:800;padding:10px 14px}
+.chip.rschip{background:var(--brand);color:var(--brand-fg);border-color:var(--brand);font-weight:800}
+.rsitem.done{opacity:.75}
 .rscheck{display:flex;gap:10px;align-items:flex-start;cursor:pointer;min-width:0}
 .rscheck input{width:22px;height:22px;flex:none;accent-color:var(--brand);margin-top:1px}
+.rsitem .tag{white-space:nowrap;flex:none}
