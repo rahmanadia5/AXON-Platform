@@ -289,3 +289,10 @@ details.dcard[open] summary{margin-bottom:6px}
 .rsitem .tag{white-space:nowrap;flex:none}
 .rsitem.flash{animation:rsflash 1.6s ease-out}
 @keyframes rsflash{0%,40%{box-shadow:0 0 0 3px var(--brand)}100%{box-shadow:0 0 0 0 transparent}}
+.topbar .in .avatar{margin-left:auto;order:2}
+.tbtns{display:flex;gap:8px;flex-wrap:wrap;order:1}
+@media (max-width:600px){.tbtns{order:3;flex-basis:100%}}
+.sync[hidden]{display:none}
+.topbar .in.nowrap{flex-wrap:nowrap}
+.topbar .in.nowrap .who{flex:1 1 auto}
+.topbar .in.nowrap .sp{flex:0 0 0}
