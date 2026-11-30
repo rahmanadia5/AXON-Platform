@@ -262,3 +262,9 @@ button{cursor:pointer}
 details.dcard summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px}
 details.dcard summary::-webkit-details-marker{display:none}
 details.dcard[open] summary{margin-bottom:6px}
+.wchart{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;align-items:end;height:130px;margin-top:6px}
+.wcol{display:flex;flex-direction:column;align-items:center;gap:4px;height:100%}
+.wbar{flex:1;width:100%;max-width:34px;background:var(--line);border-radius:8px;display:flex;align-items:flex-end;overflow:hidden}
+.wbar i{display:block;width:100%;background:var(--brand);border-radius:8px}
+.wv{font-size:11px;font-weight:700;min-height:14px}.wd{font-size:11px;color:var(--muted);text-transform:capitalize}
+.btn.big{padding-block:16px;font-size:17px}
