@@ -426,3 +426,8 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 .csel{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:10px}
 .kitem{border-radius:10px}
 @media (min-width:700px){.cday{min-height:76px}.cbar{font-size:11px}}
+.reqcard{display:flex;flex-direction:column;gap:6px}
+.reqcard.baru{border-left:4px solid var(--peach)}
+.reqlines{display:flex;flex-direction:column;gap:6px}
+.reqline{display:flex;align-items:center;gap:8px}
+.reqline .rqn{flex:1;min-width:0;font-weight:600}
