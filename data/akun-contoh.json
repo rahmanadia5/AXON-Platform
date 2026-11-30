@@ -1,1 +1,48 @@
-{"list": [{"id": "u_owner", "nama": "Nadia", "username": "nadia", "pinHash": "4ee7db2e6841f6b580820ceee89b2b99a17f99c31340b2638195f482d0afcb05", "role": "owner", "aktif": true}, {"id": "u_k1", "nama": "Contoh Kasir 1", "username": "kasir1", "pinHash": "7851ae75df18e8975ed383e251e5379b088294a6559e46f3c58046cf6611fc81", "role": "kasir", "aktif": true}, {"id": "u_k2", "nama": "Contoh Kasir 2", "username": "kasir2", "pinHash": "57cd56c12b45a6af23b227c596522defca6a7a3508fbde6d2ebc0db19c21b5d3", "role": "kasir", "aktif": true}]}
+{
+ "list": [
+  {
+   "id": "u_nadia",
+   "nama": "Nadia",
+   "username": "nadia",
+   "pinHash": "4ee7db2e6841f6b580820ceee89b2b99a17f99c31340b2638195f482d0afcb05",
+   "role": "owner",
+   "aktif": true
+  },
+  {
+   "id": "u_atar",
+   "nama": "Atar",
+   "username": "atar",
+   "pinHash": "b4cb748897dfa8c95d721088ad670cebe730738b87c05483912642a23873c6fc",
+   "role": "kasir",
+   "aktif": true,
+   "pinSementara": true
+  },
+  {
+   "id": "u_fakhri",
+   "nama": "Fakhri",
+   "username": "fakhri",
+   "pinHash": "375087071e268faa3cab56a1bd081ef3ef6a3a95b5deb3d090be6461bd43d091",
+   "role": "kasir",
+   "aktif": true,
+   "pinSementara": true
+  },
+  {
+   "id": "u_dafi",
+   "nama": "Dafi",
+   "username": "dafi",
+   "pinHash": "7a120dee218e02865149317fe51ef2427ed2ca9ebdbaa05e0a043894de67affc",
+   "role": "kasir",
+   "aktif": true,
+   "pinSementara": true
+  },
+  {
+   "id": "u_riefky",
+   "nama": "Riefky",
+   "username": "riefky",
+   "pinHash": "7aa080d21eae97550f3bc65d6c3d181472c5f1a51a5d532f8fa29eefe287c479",
+   "role": "kasir",
+   "aktif": true,
+   "pinSementara": true
+  }
+ ]
+}

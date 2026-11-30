@@ -1,1 +1,1097 @@
-{"appName": "Axon Platform", "contoh": true, "lokasi": [{"id": "g1", "nama": "Gerobak 1 (contoh)", "tipe": "gerobak", "target": 1500000}, {"id": "g2", "nama": "Gerobak 2 (contoh)", "tipe": "gerobak", "target": 1200000}, {"id": "ih", "nama": "Inhouse Bimbel", "tipe": "inhouse", "target": 600000}], "menu": [{"id": "kopsu", "nama": "Kopi Susu Aren", "kategori": "Kopi", "harga": {"default": 15000, "g2": 16000, "staff": 12000, "student": 13000, "teacher": 12000}, "urut": 1, "resep": [{"bahanId": "kopi", "qty": 18}, {"bahanId": "susu", "qty": 150}, {"bahanId": "aren", "qty": 30}, {"bahanId": "cup", "qty": 1}]}, {"id": "amer", "nama": "Americano", "kategori": "Kopi", "harga": {"default": 12000, "g2": 13000, "staff": 9000, "student": 10000, "teacher": 9000}, "urut": 2, "resep": [{"bahanId": "kopi", "qty": 18}, {"bahanId": "cup", "qty": 1}]}, {"id": "latte", "nama": "Caffe Latte", "kategori": "Kopi", "harga": {"default": 18000, "g2": 19000, "staff": 15000, "student": 16000, "teacher": 15000}, "urut": 3, "resep": [{"bahanId": "kopi", "qty": 18}, {"bahanId": "susu", "qty": 200}, {"bahanId": "cup", "qty": 1}]}, {"id": "vanil", "nama": "Kopi Susu Vanilla", "kategori": "Kopi", "harga": {"default": 17000, "g2": 18000, "staff": 14000, "student": 15000, "teacher": 14000}, "urut": 4, "resep": [{"bahanId": "kopi", "qty": 18}, {"bahanId": "susu", "qty": 150}, {"bahanId": "vanila", "qty": 20}, {"bahanId": "cup", "qty": 1}]}, {"id": "matcha", "nama": "Matcha Latte", "kategori": "Non-kopi", "harga": {"default": 18000, "g2": 19000, "staff": 15000, "student": 16000, "teacher": 15000}, "urut": 5, "resep": [{"bahanId": "matcha", "qty": 15}, {"bahanId": "susu", "qty": 180}, {"bahanId": "cup", "qty": 1}]}, {"id": "coklat", "nama": "Coklat", "kategori": "Non-kopi", "harga": {"default": 16000, "g2": 17000, "staff": 13000, "student": 14000, "teacher": 13000}, "urut": 6, "resep": [{"bahanId": "coklat", "qty": 30}, {"bahanId": "susu", "qty": 180}, {"bahanId": "cup", "qty": 1}]}, {"id": "teh", "nama": "Lemon Tea", "kategori": "Non-kopi", "harga": {"default": 10000, "g2": 11000, "staff": 7000, "student": 8000, "teacher": 7000}, "urut": 7, "resep": [{"bahanId": "teh", "qty": 1}, {"bahanId": "lemon", "qty": 30}, {"bahanId": "cup", "qty": 1}]}, {"id": "roti", "nama": "Roti Bakar", "kategori": "Snack", "harga": {"default": 10000, "staff": 9000, "student": 9000, "teacher": 9000}, "urut": 8, "resep": [{"bahanId": "roti", "qty": 1}]}, {"id": "pisang", "nama": "Pisang Coklat", "kategori": "Snack", "harga": {"default": 8000, "staff": 7000, "student": 7000, "teacher": 7000}, "urut": 9, "resep": [{"bahanId": "pisang", "qty": 1}]}], "diskonMax": 20, "catatanCepat": ["Less sugar", "Less ice", "Hot", "No ice"], "poin": {"perRupiah": 1000, "tukar": 100}, "stamp": {"target": 10}, "bahanUtama": [{"id": "kopi", "nama": "Biji kopi", "satuan": "gram"}, {"id": "susu", "nama": "Susu UHT", "satuan": "liter"}, {"id": "aren", "nama": "Gula aren cair", "satuan": "ml"}, {"id": "cup", "nama": "Cup", "satuan": "pcs"}]}
+{
+ "appName": "Axon Platform",
+ "lokasi": [
+  {
+   "id": "putih",
+   "nama": "Gerobak Putih",
+   "tipe": "gerobak",
+   "targetMinuman": 35,
+   "targetMakanan": 10
+  },
+  {
+   "id": "orange",
+   "nama": "Gerobak Orange",
+   "tipe": "gerobak",
+   "targetMinuman": 35,
+   "targetMakanan": 10
+  },
+  {
+   "id": "inhouse",
+   "nama": "Inhouse Bimbel",
+   "tipe": "inhouse",
+   "targetMinuman": 30,
+   "targetMakanan": 10
+  }
+ ],
+ "sesi": [
+  {
+   "id": "pagi",
+   "nama": "Pagi",
+   "jam": "07.00–13.15"
+  },
+  {
+   "id": "sore",
+   "nama": "Sore",
+   "jam": "13.30–18.00"
+  }
+ ],
+ "tipePembeli": [
+  {
+   "id": "staff",
+   "nama": "Staff",
+   "kasbon": true
+  },
+  {
+   "id": "tutor",
+   "nama": "Tutor",
+   "kasbon": true
+  },
+  {
+   "id": "student",
+   "nama": "Student"
+  },
+  {
+   "id": "umum",
+   "nama": "Umum"
+  }
+ ],
+ "titikContoh": [
+  "Petogogan",
+  "Masjid Pangpol 9",
+  "Masjid Jami Kramat Pela",
+  "Belakang Pasar Cipete",
+  "Taman Dharmawangsa",
+  "MRT Blok A",
+  "Melawai",
+  "Bundaran Senayan"
+ ],
+ "menu": [
+  {
+   "id": "kopi-susu",
+   "nama": "Kopi Susu",
+   "kategori": "Coffee",
+   "urut": 1,
+   "harga": {
+    "inhouse": 9000,
+    "gerobak": 9000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 9.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "susu-uht-20k",
+     "qty": 80.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 100.0
+    },
+    {
+     "bahanId": "es-batu-2k-12k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "creamer-40k-1kg",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-780k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "kopi-susu-gula-aren",
+   "nama": "Kopi Susu Gula Aren",
+   "kategori": "Coffee",
+   "urut": 2,
+   "harga": {
+    "inhouse": 12000,
+    "gerobak": 12000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 9.0
+    },
+    {
+     "bahanId": "gula-aren-cair",
+     "qty": 20.0
+    },
+    {
+     "bahanId": "susu-uht-20k",
+     "qty": 80.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 80.0
+    },
+    {
+     "bahanId": "es-batu-2k-12k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "creamer-27k-500g",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-780k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "iced-americano",
+   "nama": "Iced Americano",
+   "kategori": "Coffee",
+   "urut": 3,
+   "harga": {
+    "inhouse": 9000,
+    "gerobak": 7000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 18.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 160.0
+    },
+    {
+     "bahanId": "es-batu-25k-20k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-780k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "lemon-americano",
+   "nama": "Lemon Americano",
+   "kategori": "Coffee",
+   "urut": 4,
+   "harga": {
+    "inhouse": 10000,
+    "gerobak": 9000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 18.0
+    },
+    {
+     "bahanId": "sirup-lemon-27-5k-450g",
+     "qty": 15.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 160.0
+    },
+    {
+     "bahanId": "es-batu-25k-12k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-680k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "americano-peach",
+   "nama": "Americano Peach",
+   "kategori": "Coffee",
+   "urut": 5,
+   "harga": {
+    "inhouse": 15000,
+    "gerobak": 9000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 9.0
+    },
+    {
+     "bahanId": "sirup-delifru-peach",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 5.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 160.0
+    },
+    {
+     "bahanId": "es-batu-25k-12k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-680k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "premium-cafe-latte",
+   "nama": "Premium Cafe Latte",
+   "kategori": "Coffee",
+   "urut": 6,
+   "harga": {
+    "inhouse": 15000,
+    "gerobak": 15000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 9.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "susu-uht-25k",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "es-batu-2k-12k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-780k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "vanilla-latte",
+   "nama": "Vanilla Latte",
+   "kategori": "Coffee",
+   "urut": 7,
+   "harga": {
+    "inhouse": 15000,
+    "gerobak": 15000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 9.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "susu-uht-25k",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "es-batu-2k-12k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "sirup-vanilla",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-680k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "stevia-latte",
+   "nama": "Stevia Latte",
+   "kategori": "Coffee",
+   "urut": 8,
+   "harga": {
+    "inhouse": 12000,
+    "gerobak": 12000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "houseblend-80-20",
+     "qty": 9.0
+    },
+    {
+     "bahanId": "stevia",
+     "qty": 0.1
+    },
+    {
+     "bahanId": "susu-uht-20k",
+     "qty": 80.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 100.0
+    },
+    {
+     "bahanId": "es-batu-2k-12k-per-20l",
+     "qty": 200.0
+    },
+    {
+     "bahanId": "creamer-40k-1kg",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-tutup-straw-780k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "espresso",
+   "nama": "Espresso",
+   "kategori": "Coffee",
+   "urut": 9,
+   "harga": {
+    "inhouse": 5000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "cinnamon-latte",
+   "nama": "Cinnamon Latte",
+   "kategori": "Coffee",
+   "urut": 10,
+   "harga": {
+    "inhouse": 15000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "iced-americano-1-shot",
+   "nama": "Iced Americano + 1 Shot",
+   "kategori": "Coffee",
+   "urut": 11,
+   "harga": {
+    "inhouse": 14000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "iced-americano-triple-shot",
+   "nama": "Iced Americano Triple Shot",
+   "kategori": "Coffee",
+   "urut": 12,
+   "harga": {
+    "inhouse": 20000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "americano-green-apple",
+   "nama": "Americano Green Apple",
+   "kategori": "Coffee",
+   "urut": 13,
+   "harga": {
+    "inhouse": 12000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "kopi-susu-pistachio",
+   "nama": "Kopi Susu Pistachio",
+   "kategori": "Coffee",
+   "urut": 14,
+   "harga": {
+    "inhouse": 15000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "kopi-susu-butterscotch-full-susu",
+   "nama": "Kopi Susu Butterscotch Full Susu",
+   "kategori": "Coffee",
+   "urut": 15,
+   "harga": {
+    "inhouse": 15000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "iced-tea",
+   "nama": "Iced Tea",
+   "kategori": "Non Coffee",
+   "urut": 16,
+   "harga": {
+    "inhouse": 8000,
+    "gerobak": 5000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "teh-celup",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 17.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 250.0
+    },
+    {
+     "bahanId": "es-batu-2k-per-1l",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-770k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "lemon-tea",
+   "nama": "Lemon Tea",
+   "kategori": "Non Coffee",
+   "urut": 17,
+   "harga": {
+    "inhouse": 9000,
+    "gerobak": 9000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "teh-celup",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 8.0
+    },
+    {
+     "bahanId": "sirup-lemon-25k-350g",
+     "qty": 20.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 250.0
+    },
+    {
+     "bahanId": "es-batu-2k-per-1l",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-770k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "matcha-latte",
+   "nama": "Matcha Latte",
+   "kategori": "Non Coffee",
+   "urut": 18,
+   "harga": {
+    "inhouse": 15000,
+    "gerobak": 15000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "pure-matcha",
+     "qty": 2.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 10.0
+    },
+    {
+     "bahanId": "susu-22k-matcha",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 50.0
+    },
+    {
+     "bahanId": "es-batu-2k-per-1l",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-285k-500",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "choco-creamy",
+   "nama": "Choco Creamy",
+   "kategori": "Non Coffee",
+   "urut": 19,
+   "harga": {
+    "inhouse": 12000,
+    "gerobak": 12000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [
+    {
+     "bahanId": "chocolate-bubuk",
+     "qty": 8.0
+    },
+    {
+     "bahanId": "gula-pasir",
+     "qty": 15.0
+    },
+    {
+     "bahanId": "creamer-50k-1kg",
+     "qty": 20.0
+    },
+    {
+     "bahanId": "air-galon",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "es-batu-2k-per-1l",
+     "qty": 150.0
+    },
+    {
+     "bahanId": "tenaga-produksi",
+     "qty": 1.0
+    },
+    {
+     "bahanId": "gelas-770k-1000",
+     "qty": 1.0
+    }
+   ],
+   "jenis": "minuman"
+  },
+  {
+   "id": "vanilla-tea",
+   "nama": "Vanilla Tea",
+   "kategori": "Non Coffee",
+   "urut": 20,
+   "harga": {
+    "inhouse": 9000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "milktea-peach",
+   "nama": "Milktea Peach",
+   "kategori": "Non Coffee",
+   "urut": 21,
+   "harga": {
+    "inhouse": 15000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "peach-tea",
+   "nama": "Peach Tea",
+   "kategori": "Non Coffee",
+   "urut": 22,
+   "harga": {
+    "inhouse": 12000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "choco-mint",
+   "nama": "Choco Mint",
+   "kategori": "Non Coffee",
+   "urut": 23,
+   "harga": {
+    "inhouse": 15000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true,
+   "resepBelumAda": true
+  },
+  {
+   "id": "chicken-katsu-ricebowl",
+   "nama": "Chicken Katsu Ricebowl",
+   "kategori": "Meals",
+   "urut": 24,
+   "harga": {
+    "inhouse": 18000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "chicken-karaage-ricebowl",
+   "nama": "Chicken Karaage Ricebowl",
+   "kategori": "Meals",
+   "urut": 25,
+   "harga": {
+    "inhouse": 18000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "chicken-mayo-ricebowl",
+   "nama": "Chicken Mayo Ricebowl",
+   "kategori": "Meals",
+   "urut": 26,
+   "harga": {
+    "inhouse": 18000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "dimsum-isi-2",
+   "nama": "Dimsum isi 2",
+   "kategori": "Meals",
+   "urut": 27,
+   "harga": {
+    "inhouse": 12000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "dimsum-isi-4",
+   "nama": "Dimsum isi 4",
+   "kategori": "Meals",
+   "urut": 28,
+   "harga": {
+    "inhouse": 20000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "french-fries",
+   "nama": "French Fries",
+   "kategori": "Meals",
+   "urut": 29,
+   "harga": {
+    "inhouse": 18000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "otak-otak",
+   "nama": "Otak Otak",
+   "kategori": "Meals",
+   "urut": 30,
+   "harga": {
+    "inhouse": 15000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "mix-fries",
+   "nama": "Mix Fries",
+   "kategori": "Meals",
+   "urut": 31,
+   "harga": {
+    "inhouse": 18000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "buah",
+   "nama": "Buah",
+   "kategori": "Meals",
+   "urut": 32,
+   "harga": {
+    "inhouse": 9000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "donut",
+   "nama": "Donut",
+   "kategori": "Meals",
+   "urut": 33,
+   "harga": {
+    "inhouse": 5000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "snack",
+   "nama": "Snack",
+   "kategori": "Meals",
+   "urut": 34,
+   "harga": {
+    "inhouse": 5000,
+    "gerobak": 5000
+   },
+   "jual": [
+    "inhouse",
+    "gerobak"
+   ],
+   "resep": [],
+   "jenis": "makanan",
+   "tanpaStok": true
+  },
+  {
+   "id": "nasi",
+   "nama": "Nasi",
+   "kategori": "Ala Carte",
+   "urut": 35,
+   "harga": {
+    "inhouse": 6000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true
+  },
+  {
+   "id": "susu-uht",
+   "nama": "Susu UHT",
+   "kategori": "Ala Carte",
+   "urut": 36,
+   "harga": {
+    "inhouse": 10000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true
+  },
+  {
+   "id": "extra-espresso",
+   "nama": "Extra Espresso",
+   "kategori": "Ala Carte",
+   "urut": 37,
+   "harga": {
+    "inhouse": 6000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "minuman",
+   "tanpaStok": true
+  },
+  {
+   "id": "promo-dimsum-nasi",
+   "nama": "Promo Dimsum + Nasi",
+   "kategori": "Promo",
+   "urut": 38,
+   "harga": {
+    "inhouse": 20000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "promo",
+   "tanpaStok": true
+  },
+  {
+   "id": "promo-choco-buy-2-get-1",
+   "nama": "Promo Choco Buy 2 Get 1",
+   "kategori": "Promo",
+   "urut": 39,
+   "harga": {
+    "inhouse": 24000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "promo",
+   "tanpaStok": true
+  },
+  {
+   "id": "promo-ricebowl-lemon-tea",
+   "nama": "Promo Ricebowl + Lemon Tea",
+   "kategori": "Promo",
+   "urut": 40,
+   "harga": {
+    "inhouse": 23000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "promo",
+   "tanpaStok": true
+  },
+  {
+   "id": "promo-dimsum-kopi-susu",
+   "nama": "Promo Dimsum + Kopi Susu",
+   "kategori": "Promo",
+   "urut": 41,
+   "harga": {
+    "inhouse": 20000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "promo",
+   "tanpaStok": true
+  },
+  {
+   "id": "promo-matcha-buy-2",
+   "nama": "Promo Matcha Buy 2",
+   "kategori": "Promo",
+   "urut": 42,
+   "harga": {
+    "inhouse": 24000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "promo",
+   "tanpaStok": true
+  },
+  {
+   "id": "promo-ricebowl-americano",
+   "nama": "Promo Ricebowl + Americano",
+   "kategori": "Promo",
+   "urut": 43,
+   "harga": {
+    "inhouse": 23000
+   },
+   "jual": [
+    "inhouse"
+   ],
+   "resep": [],
+   "jenis": "promo",
+   "tanpaStok": true
+  }
+ ],
+ "diskonMax": 20,
+ "wastePersen": 5,
+ "komisiPerCup": 1000,
+ "gajiPerShift": 75000,
+ "catatanCepat": [
+  "Less sugar",
+  "Less ice",
+  "No ice",
+  "Hot"
+ ],
+ "poin": {
+  "perRupiah": 1000,
+  "tukar": 100
+ },
+ "stamp": {
+  "target": 10
+ }
+}

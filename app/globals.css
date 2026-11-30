@@ -195,3 +195,8 @@ button{cursor:pointer}
 .tbl tr.total td{border-top:1px solid var(--line)}
 @media (max-width:860px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pgrid{grid-template-columns:1fr}.thumb.xl{width:120px;height:120px}}
 .sheet .tbl{min-width:0}
+/* data asli: target 2 bar, pembayaran 5 tombol */
+.target{flex-wrap:wrap}
+.target .tl{font-weight:700;color:var(--fg)}
+.target .tbar{min-width:60px}
+.pay{grid-template-columns:repeat(3,1fr)}

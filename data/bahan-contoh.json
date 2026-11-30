@@ -1,1 +1,380 @@
-{"contoh": true, "list": [{"id": "kopi", "nama": "Biji kopi", "satuan": "gram", "kemasan": {"nama": "pack 1kg", "isi": 1000}, "minGudang": 3000, "minLokasi": 500}, {"id": "susu", "nama": "Susu UHT", "satuan": "ml", "kemasan": {"nama": "karton 12L", "isi": 12000}, "minGudang": 24000, "minLokasi": 3000}, {"id": "aren", "nama": "Gula aren cair", "satuan": "ml", "kemasan": {"nama": "botol 1L", "isi": 1000}, "minGudang": 2000, "minLokasi": 300}, {"id": "vanila", "nama": "Sirup vanila", "satuan": "ml", "kemasan": {"nama": "botol 750ml", "isi": 750}, "minGudang": 750, "minLokasi": 150}, {"id": "matcha", "nama": "Bubuk matcha", "satuan": "gram", "kemasan": {"nama": "pack 500g", "isi": 500}, "minGudang": 500, "minLokasi": 100}, {"id": "coklat", "nama": "Bubuk coklat", "satuan": "gram", "kemasan": {"nama": "pack 1kg", "isi": 1000}, "minGudang": 1000, "minLokasi": 200}, {"id": "teh", "nama": "Teh celup", "satuan": "pcs", "kemasan": {"nama": "box 100", "isi": 100}, "minGudang": 50, "minLokasi": 10}, {"id": "lemon", "nama": "Sirup lemon", "satuan": "ml", "kemasan": {"nama": "botol 750ml", "isi": 750}, "minGudang": 750, "minLokasi": 150}, {"id": "cup", "nama": "Cup + tutup", "satuan": "pcs", "kemasan": {"nama": "slop 50", "isi": 50}, "minGudang": 300, "minLokasi": 50}, {"id": "roti", "nama": "Roti bakar (beli jadi)", "satuan": "pcs", "kemasan": {"nama": "pack 10", "isi": 10}, "minGudang": 10, "minLokasi": 5}, {"id": "pisang", "nama": "Pisang coklat (beli jadi)", "satuan": "pcs", "kemasan": {"nama": "pack 10", "isi": 10}, "minGudang": 10, "minLokasi": 5}]}
+{
+ "list": [
+  {
+   "id": "houseblend-80-20",
+   "nama": "Houseblend 80:20",
+   "kategori": "Kopi",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 1.000 gram",
+    "isi": 1000
+   },
+   "hargaPack": 140000,
+   "hargaPackGrosir": 112000,
+   "harga": 140.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "gula-pasir",
+   "nama": "Gula pasir",
+   "kategori": "Pemanis",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 1.000 gram",
+    "isi": 1000
+   },
+   "hargaPack": 17500,
+   "hargaPackGrosir": 12000,
+   "harga": 17.5,
+   "minGudang": 1000
+  },
+  {
+   "id": "gula-aren-cair",
+   "nama": "Gula aren cair",
+   "kategori": "Pemanis",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 1.000 gram",
+    "isi": 1000
+   },
+   "hargaPack": 54000,
+   "hargaPackGrosir": 45000,
+   "harga": 54.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "stevia",
+   "nama": "Stevia",
+   "kategori": "Pemanis",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 15 ml",
+    "isi": 15
+   },
+   "hargaPack": 38000,
+   "hargaPackGrosir": 32000,
+   "harga": 2533.3333333333335,
+   "minGudang": 15
+  },
+  {
+   "id": "sirup-vanilla",
+   "nama": "Sirup vanilla",
+   "kategori": "Sirup",
+   "satuan": "cc",
+   "kemasan": {
+    "nama": "botol 460 cc",
+    "isi": 460
+   },
+   "hargaPack": 28000,
+   "hargaPackGrosir": 23000,
+   "harga": 60.869565217391305,
+   "minGudang": 460
+  },
+  {
+   "id": "sirup-lemon-27-5k-450g",
+   "nama": "Sirup lemon 27,5k/450g",
+   "kategori": "Sirup",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 450 gram",
+    "isi": 450
+   },
+   "hargaPack": 27500,
+   "hargaPackGrosir": 25000,
+   "harga": 61.111111111111114,
+   "minGudang": 450
+  },
+  {
+   "id": "sirup-lemon-25k-350g",
+   "nama": "Sirup lemon 25k/350g",
+   "kategori": "Sirup",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 350 gram",
+    "isi": 350
+   },
+   "hargaPack": 25000,
+   "hargaPackGrosir": null,
+   "harga": 71.42857142857143,
+   "minGudang": 350
+  },
+  {
+   "id": "sirup-delifru-peach",
+   "nama": "Sirup Delifru peach",
+   "kategori": "Sirup",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 500 gram",
+    "isi": 500
+   },
+   "hargaPack": 58000,
+   "hargaPackGrosir": 52000,
+   "harga": 116.0,
+   "minGudang": 500
+  },
+  {
+   "id": "susu-uht-20k",
+   "nama": "Susu UHT 20k",
+   "kategori": "Susu",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 1.000 ml",
+    "isi": 1000
+   },
+   "hargaPack": 20000,
+   "hargaPackGrosir": 16000,
+   "harga": 20.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "susu-uht-25k",
+   "nama": "Susu UHT 25k",
+   "kategori": "Susu",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 1.000 ml",
+    "isi": 1000
+   },
+   "hargaPack": 25000,
+   "hargaPackGrosir": 19000,
+   "harga": 25.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "susu-22k-matcha",
+   "nama": "Susu 22k (Matcha)",
+   "kategori": "Susu",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 1.000 ml",
+    "isi": 1000
+   },
+   "hargaPack": 22000,
+   "hargaPackGrosir": null,
+   "harga": 22.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "creamer-40k-1kg",
+   "nama": "Creamer 40k/1kg",
+   "kategori": "Creamer",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 1.000 gram",
+    "isi": 1000
+   },
+   "hargaPack": 40000,
+   "hargaPackGrosir": 36000,
+   "harga": 40.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "creamer-27k-500g",
+   "nama": "Creamer 27k/500g",
+   "kategori": "Creamer",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 500 gram",
+    "isi": 500
+   },
+   "hargaPack": 27000,
+   "hargaPackGrosir": 18000,
+   "harga": 54.0,
+   "minGudang": 500
+  },
+  {
+   "id": "creamer-50k-1kg",
+   "nama": "Creamer 50k/1kg",
+   "kategori": "Creamer",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 1.000 gram",
+    "isi": 1000
+   },
+   "hargaPack": 50000,
+   "hargaPackGrosir": null,
+   "harga": 50.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "chocolate-bubuk",
+   "nama": "Chocolate bubuk",
+   "kategori": "Coklat",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 250 gram",
+    "isi": 250
+   },
+   "hargaPack": 90000,
+   "hargaPackGrosir": null,
+   "harga": 360.0,
+   "minGudang": 250
+  },
+  {
+   "id": "pure-matcha",
+   "nama": "Pure matcha",
+   "kategori": "Matcha",
+   "satuan": "gram",
+   "kemasan": {
+    "nama": "pack 80 gram",
+    "isi": 80
+   },
+   "hargaPack": 90000,
+   "hargaPackGrosir": null,
+   "harga": 1125.0,
+   "minGudang": 80
+  },
+  {
+   "id": "teh-celup",
+   "nama": "Teh celup",
+   "kategori": "Teh",
+   "satuan": "kantong",
+   "kemasan": {
+    "nama": "box 25 kantong",
+    "isi": 25
+   },
+   "hargaPack": 10000,
+   "hargaPackGrosir": null,
+   "harga": 400.0,
+   "minGudang": 25
+  },
+  {
+   "id": "air-galon",
+   "nama": "Air galon",
+   "kategori": "Air & Es",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 20.000 ml",
+    "isi": 20000
+   },
+   "hargaPack": 22000,
+   "hargaPackGrosir": 15000,
+   "harga": 1.1,
+   "minGudang": 20000
+  },
+  {
+   "id": "es-batu-25k-20k-per-20l",
+   "nama": "Es batu 25k/20k per 20L",
+   "kategori": "Air & Es",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 20.000 ml",
+    "isi": 20000
+   },
+   "hargaPack": 25000,
+   "hargaPackGrosir": 20000,
+   "harga": 1.25,
+   "minGudang": 20000
+  },
+  {
+   "id": "es-batu-25k-12k-per-20l",
+   "nama": "Es batu 25k/12k per 20L",
+   "kategori": "Air & Es",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 20.000 ml",
+    "isi": 20000
+   },
+   "hargaPack": 25000,
+   "hargaPackGrosir": 12000,
+   "harga": 1.25,
+   "minGudang": 20000
+  },
+  {
+   "id": "es-batu-2k-12k-per-20l",
+   "nama": "Es batu 2k/12k per 20L",
+   "kategori": "Air & Es",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 20.000 ml",
+    "isi": 20000
+   },
+   "hargaPack": 2000,
+   "hargaPackGrosir": 12000,
+   "harga": 0.1,
+   "minGudang": 20000
+  },
+  {
+   "id": "es-batu-2k-per-1l",
+   "nama": "Es batu 2k per 1L",
+   "kategori": "Air & Es",
+   "satuan": "ml",
+   "kemasan": {
+    "nama": "pack 1.000 ml",
+    "isi": 1000
+   },
+   "hargaPack": 2000,
+   "hargaPackGrosir": null,
+   "harga": 2.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "tenaga-produksi",
+   "nama": "Tenaga produksi",
+   "kategori": "Tenaga",
+   "satuan": "cup",
+   "kemasan": null,
+   "hargaPack": 500,
+   "hargaPackGrosir": 500,
+   "harga": 500.0,
+   "minGudang": 0,
+   "tanpaStok": true
+  },
+  {
+   "id": "gelas-tutup-straw-780k-1000",
+   "nama": "Gelas+tutup+straw 780k/1000",
+   "kategori": "Kemasan",
+   "satuan": "pc",
+   "kemasan": {
+    "nama": "dus 1.000 pc",
+    "isi": 1000
+   },
+   "hargaPack": 780000,
+   "hargaPackGrosir": 550000,
+   "harga": 780.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "gelas-tutup-straw-680k-1000",
+   "nama": "Gelas+tutup+straw 680k/1000",
+   "kategori": "Kemasan",
+   "satuan": "pc",
+   "kemasan": {
+    "nama": "dus 1.000 pc",
+    "isi": 1000
+   },
+   "hargaPack": 680000,
+   "hargaPackGrosir": 550000,
+   "harga": 680.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "gelas-770k-1000",
+   "nama": "Gelas 770k/1000",
+   "kategori": "Kemasan",
+   "satuan": "pc",
+   "kemasan": {
+    "nama": "dus 1.000 pc",
+    "isi": 1000
+   },
+   "hargaPack": 770000,
+   "hargaPackGrosir": null,
+   "harga": 770.0,
+   "minGudang": 1000
+  },
+  {
+   "id": "gelas-285k-500",
+   "nama": "Gelas 285k/500",
+   "kategori": "Kemasan",
+   "satuan": "pc",
+   "kemasan": {
+    "nama": "dus 500 pc",
+    "isi": 500
+   },
+   "hargaPack": 285000,
+   "hargaPackGrosir": null,
+   "harga": 570.0,
+   "minGudang": 500
+  }
+ ]
+}
