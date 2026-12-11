@@ -464,3 +464,17 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 .rsi{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .rsn{display:flex;flex-direction:column;min-width:0}
 .rsi .uin{width:140px}
+/* poin member */
+.mlist{margin-top:10px}
+.mcard{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;box-shadow:0 1px 2px rgba(17,16,31,.06),0 4px 14px -8px rgba(17,16,31,.18)}
+.mcard.bisa{border-color:var(--ok)}
+.mav{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;background:var(--lav);color:var(--fg)}
+.mbody{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.mbody .r{gap:8px}
+.mbar{height:6px;border-radius:999px;background:var(--line);overflow:hidden}
+.mbar i{display:block;height:100%;background:linear-gradient(90deg,#5b4fa8,#3f376f);border-radius:999px}
+.mcard.bisa .mbar i{background:var(--ok)}
+.mpoin{display:flex;flex-direction:column;align-items:flex-end;flex:none}
+.mpoin b{font-size:22px;line-height:1}
+.mpoin small{font-size:11px;color:var(--muted)}
+.dcard .chk{white-space:normal;max-width:100%;box-sizing:border-box}
