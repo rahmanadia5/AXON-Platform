@@ -1,14 +1,6 @@
 {
  "list": [
   {
-   "id": "u_nadia",
-   "nama": "Nadia",
-   "username": "nadia",
-   "pinHash": "4ee7db2e6841f6b580820ceee89b2b99a17f99c31340b2638195f482d0afcb05",
-   "role": "owner",
-   "aktif": true
-  },
-  {
    "id": "u_aul",
    "nama": "Mas Aul",
    "username": "aul",
