@@ -453,3 +453,9 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 .pgrid,.pgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important}
 .pcard{flex-direction:column;align-items:stretch;padding:8px}
 .pcard>.thumb{width:100%;height:auto;aspect-ratio:16/10;border-radius:10px;font-size:22px}
+/* login 2 langkah */
+.pinpanel{max-width:420px;margin-inline:auto}
+.pinback{display:flex;align-items:center;gap:10px}
+.pinwho{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;margin:8px 0 4px}
+.pinwho b{font-size:22px}
+.pinpanel .field label{text-align:center;width:100%}
