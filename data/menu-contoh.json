@@ -1108,8 +1108,8 @@
   "Hot"
  ],
  "poin": {
-  "perRupiah": 1000,
-  "tukar": 100
+  "perCup": 1,
+  "tukar": 10
  },
  "stamp": {
   "target": 10
