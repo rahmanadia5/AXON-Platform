@@ -47,8 +47,16 @@
    "kasbon": true
   },
   {
-   "id": "student",
-   "nama": "Student"
+   "id": "tg",
+   "nama": "TG"
+  },
+  {
+   "id": "ausbildung",
+   "nama": "Ausbildung"
+  },
+  {
+   "id": "online",
+   "nama": "Online"
   },
   {
    "id": "umum",
